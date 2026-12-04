@@ -1295,9 +1295,7 @@
                         <!-- FRI -->
                         <TableBodyCell>
                             <Listgroup items={FRI_2_3} let:item class="md:w-fit mx-auto text-center shadow-md black-color">
-                                <span style="color:{item.tutor.t_color}">
-                                    {item.tutor.t_name} {item.note}
-                                  </span>
+                                {item}
                             </Listgroup>
                         </TableBodyCell>
                     </TableBodyRow>
@@ -1339,9 +1337,7 @@
                         <!-- FRI -->
                         <TableBodyCell>
                             <Listgroup items={FRI_3_4} let:item class="md:w-fit mx-auto text-center shadow-md black-color">
-                                <span style="color:{item.tutor.t_color}">
-                                    {item.tutor.t_name} {item.note}
-                                  </span>
+                                {item}
                             </Listgroup>
                         </TableBodyCell>
                     </TableBodyRow>
