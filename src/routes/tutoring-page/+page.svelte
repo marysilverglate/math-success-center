@@ -284,7 +284,7 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            
+                            [15,16], [16,17], [17,18], [18,19], [19,20]
                           ],
                     /*T*/ 
                           [
@@ -296,7 +296,7 @@
                           ],
                     /*R*/ 
                           [
-                            [17,18], [18,19], [19,20]
+                            
                           ], 
                     /*F*/ 
                           [
@@ -315,23 +315,23 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [13,14], [14, 15], [17, 18], [18,19], [19,20]
+                            [15,16], [16,17], [17,18], [18,19], [19,20]
                           ],
                     /*T*/ 
                           [
-                            [17, 18], [18,19], [19,20]
+                            [12,13], [13,14], [14, 15], [15,16], [16,17]
                           ],
                     /*W*/ 
                           [
-                            [9, 10], [10,11]
+                            
                           ],
                     /*R*/ 
                           [
-                            [10,11], [11,12], [12,13], [13,14]
+                            [15,16], [16,17], [17,18], [18,19], [19,20]
                           ], 
                     /*F*/ 
                           [
-                            [12,13]
+                            
                           ] 
                    ]
     };
@@ -347,23 +347,23 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [15, 16], [16, 17]
+                            [9,10], [10,11], [11,12], [12,13]
                           ],
                     /*T*/ 
                           [
-                            [12,13], [14.5,15], [15,16], [16,17]
+                            [13,14], [14, 15], [15,16], [16,17]
                           ],
                     /*W*/ 
                           [
-                            [16, 17], [17, 18]
+                            [13,14], [14, 15], [15,16], [16,17]
                           ],
                     /*R*/ 
                           [
-                            [14.5,15], [16, 17], [17, 18], [18,19], [19,20]
+                            
                           ], 
                     /*F*/ 
                           [
-                            [11, 12]
+                            [11,12], [12,13]
                           ] 
                    ]
     };
@@ -378,14 +378,14 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [9,10] , [10,11], [11,12], [12,13], [13,14], [14,15]
+                            
                           ],
                     /*T*/ 
                           [
                           ],
                     /*W*/ 
                           [
-                            [13,14], [14, 15], [15, 16]
+                            
                           ],
                     /*R*/ 
                           [
@@ -393,7 +393,7 @@
                           ], 
                     /*F*/ 
                           [
-                            [9,10] , [10,11], [11,12], [12,13], [13,14], [14,15]
+                            
                           ] 
                    ]
     };
@@ -408,23 +408,23 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [9,10], [14,15], [15,16], [16,17]
+                            [9,10], [10,11], [13,14], [14,15], [15,16], [16,17]
                           ],
                     /*T*/ 
                           [
-                            [14.5,15], [15.16], [16,17]
+                            [11,12], [12,13]
                           ],
                     /*W*/ 
                           [
-                            [9,10], [14,15], [15,16], [16,17]
+                            [11,12], [12,13]
                           ],
                     /*R*/ 
                           [
-                            [14.5,15], [15.16], [16,17], [17,18]
+                            [9,10], [10,11], [13,14], [14,15], [15,16], [16,17]
                           ], 
                     /*F*/ 
                           [
-                            [9,10]
+                            
                           ] 
                    ]
     };
@@ -439,23 +439,23 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [12, 13], [13,14]
+                            [11,12], [12, 13], [13,14], [14,15]
                           ],
                     /*T*/ 
                           [
-                            [13, 14], [14,15]
+                            [9,10], [10,11]
                           ],
                     /*W*/ 
                           [
-                            [12, 13], [13,14]
+                            [14, 15]
                           ],
                     /*R*/ 
                           [
-                            [13, 14], [14,15.5]
+                            [12,13]
                           ], 
                     /*F*/ 
                           [
-                            [13,14]
+                            [9,10], [10,11], [13,14]
                           ] 
                    ]
     };
@@ -470,23 +470,23 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [10,11], [11,12]
+                            
                           ],
                     /*T*/ 
                           [
-                            [9,10], [10,11], [11,12], [12,13]
+                            
                           ],
                     /*W*/ 
                           [
-                            [10,11], [11,12], [14,15]
+                            
                           ],
                     /*R*/ 
                           [
-                            [15,16], [16,17]
+                            
                           ], 
                     /*F*/ 
                           [
-                            [10,11], [14,15], [15,16]
+                            
                           ] 
                    ]
     };
@@ -513,7 +513,7 @@
                           ],
                     /*R*/ 
                           [
-                            [9,10], [11,12]
+                            
                           ], 
                     /*F*/ 
                           [
@@ -532,23 +532,23 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [10,11], [11,12], [12,13], [17,18]
+                            [11,12], [12,13], [13,14], [14,15]
                           ],
                     /*T*/ 
                           [
-                            
+                            [17,18], [18,19], [19,20]
                           ],
                     /*W*/ 
                           [
-                            [10,11], [11,12], [12,13], [13,14] 
+                            [9,10], [10,11], [11,12], [12,13], [13,14] 
                           ],
                     /*R*/ 
                           [
-                            [9,10], [11,12], [18,19], [19,20]
+                            [9,10], [10,11], [11,12]
                           ], 
                     /*F*/ 
                           [
-                            [11,12], [12,13]
+                            
                           ] 
                    ]
     };
@@ -563,19 +563,19 @@
         // Tutor hours
         t_hours : [
                     /*M*/ [ 
-                            [18,19], [19,20]
+                            
                           ],
                     /*T*/ 
                           [
-                            [10,11], [11,12], [12,13], [13,14]
+                            [9,10], [10,11], [11,12], [12,13]
                           ],
                     /*W*/ 
                           [
-                            [11,12], [12,13], [18,19], [19,20]
+                            
                           ],
                     /*R*/ 
                           [
-                            [12,13], [13,14], [14,15], [15,16]
+                            
                           ], 
                     /*F*/ 
                           [
@@ -610,7 +610,7 @@
                           ], 
                     /*F*/ 
                           [
-                            [12.5,13], [13,14]
+                            
                           ] 
                    ]
     };
@@ -635,259 +635,222 @@
      
     // MONDAY
     const MON_9_10 = [
-                        {tutor: maxwell, note: "(CS 1)"},
-                        {tutor: jamie}
+                        {tutor: nate, note: "(CS 2)"},
+                        {tutor: "Dr. Martin"},
+                        {tutor: maxwell, note: "(CS 1)"}
                     ];
     const MON_10_11 = [
-                        {tutor: jamie},
-                        {tutor: rowan},
-                        {tutor: desi}
+                        {tutor: nate, note: "(CS 2)"},
+                        {tutor: "Dr. Martin"},
+                        {tutor: maxwell, note: "(CS 1)"}
                     ];
     const MON_11_12 = [
-                        {tutor: jamie},
-                        {tutor: rowan},
-                        {tutor: desi}
+                        {tutor: nate, note: "(CS 2)"},
+                        {tutor: rowan, note: "(CS 2)"},
+                        {tutor: mary}
                     ];
     const MON_12_1 = [
-                        {tutor: jamie},
-                        {tutor: rowan},
+                        {tutor: nate, note: "(CS 2)"},
+                        {tutor: rowan, note: "(CS 2)"},
                         {tutor: mary}
                     ];
     const MON_1_2 = [
-                        {tutor: mattie},
-                        {tutor: jamie},
-                        {tutor: mary}
+                        {tutor: rowan, note: "(CS 2)"},
+                        {tutor: mary},
+                        {tutor: maxwell, note: "(CS 1)"}
                     ];
     const MON_2_3 = [
-                        {tutor: mattie},
-                        {tutor: jamie},
-                        {tutor: maxwell, note: "(CS1)"}
+                        {tutor: rowan, note: "(CS 2)"},
+                        {tutor: mary},
+                        {tutor: maxwell, note: "(CS 1)"}
                     ];
     const MON_3_4 = [
-                        {tutor: nate},
-                        {tutor: maxwell, note: "(CS1)"}
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: maxwell, note: "(CS1)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const MON_4_5 = [
-                        {tutor: nate},
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: mattie, note: "(CS2)"},
                         {tutor: maxwell, note: "(CS1)"}
                     ];
     const MON_5_6 = [
-                        {tutor: mattie},
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: rowan}
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const MON_6_7 = [
-                        {tutor: mattie},
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: madison}
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const MON_7_8 = [
-                        {tutor: mattie},
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: madison}
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
                     
 
     // TUESDAY
     const TUE_9_10 = [
-                        {tutor: desi},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: jordan, note: "(CS1 & P1)"},
+                        {tutor: madison, note: "(P2)"},
+                        {tutor: mary}
                     ];
     const TUE_10_11 = [
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: desi},
-                        {tutor: madison}
+                        {tutor: madison, note: "(P2)"},
+                        {tutor: mary}
                     ];
     const TUE_11_12 = [
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: desi},
-                        {tutor: madison}
+                        {tutor: madison, note: "(P2)"},
+                        {tutor: maxwell, note: "(C1)"}
                     ];
     const TUE_12_1 = [
-                        {tutor: madison}, 
-                        {tutor: desi},
-                        {tutor: nate}
-
+                        {tutor: madison, note: "(P2)"},
+                        {tutor: maxwell, note: "(C1)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const TUE_1_2 = [
-                        {tutor: madison},
-                        {tutor: mary}
+                        {tutor: nate, note: "(C2)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const TUE_2_3 = [
-                        {tutor: mary},
-                        {tutor: nate, note: "[2:30-]"},
-                        {tutor: maxwell, note: "(CS1) [2:30-]"}
+                        {tutor: nate, note: "(C2)"},
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const TUE_3_4 = [
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: nate},
-                        {tutor: maxwell, note: "(CS1)"}
+                        {tutor: mattie, note: "(CS2)"},
+                        {tutor: nate, note: "(C2)"}
                     ];
     const TUE_4_5 = [
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: nate},
-                        {tutor: maxwell, note: "(CS1)"}
+                        {tutor: mattie, note: "(CS2)"},
+                        {tutor: nate, note: "(C2)"}
                     ];
     const TUE_5_6 = [
+                        {tutor: jordan, note: "(CS1 & P1)"},
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: mattie},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const TUE_6_7 = [
+                        {tutor: jordan, note: "(CS1 & P1)"},
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: mattie},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const TUE_7_8 = [
+                        {tutor: jordan, note: "(CS1 & P1)"},
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: mattie},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: rowan, note: "(C2)"}
                     ];
 
     // WEDNESDAY
     const WED_9_10 = [
-                        {tutor: mattie},
-                        {tutor: maxwell, note: "(CS1)"},
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const WED_10_11 = [
-                        {tutor: mattie},
-                        {tutor: rowan},
-                        {tutor: desi}
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const WED_11_12 = [
-                        {tutor: rowan},
-                        {tutor: desi},
-                        {tutor: madison}
+                        {tutor: maxwell, note: "(C1)"},
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const WED_12_1 = [
-                        {tutor: rowan },
-                        {tutor: madison},
-                        {tutor: mary}
+                        {tutor: maxwell, note: "(C1)"},
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const WED_1_2 = [
-                        {tutor: jamie},
-                        {tutor: rowan},
-                        {tutor: mary}
+                        {tutor: nate, note: "(C2)"},
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const WED_2_3 = [
-                        {tutor: jamie},
-                        {tutor: maxwell, note: "(CS1)"},
-                        {tutor: desi}
+                        {tutor: nate, note: "(C2)"},
+                        {tutor: mary}
                     ];
     const WED_3_4 = [
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: jamie},
-                        {tutor: maxwell, note: "(CS1)"}
+                        {tutor: mattie, note: "(C2)"},
+                        {tutor: nate, note: "(CS2)"}
                     ];
     const WED_4_5 = [
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: nate},
-                        {tutor: maxwell, note: "(CS1)"}
+                        {tutor: mattie, note: "(C2)"},
+                        {tutor: nate, note: "(CS2)"}
                     ];
     const WED_5_6 = [
+                        {tutor: jordan, note: "(CS1 & P1)"},
                         {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: nate},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: rowan, note: "(C2)"}
+                        
                     ];
     const WED_6_7 = [
-                        {tutor: bailey, note: "(CS1 & P1)"},
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: madison}
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const WED_7_8 = [
-                        {tutor: bailey, note: "(CS1 & P1)"},
                         {tutor: jordan, note: "(CS1 & P1)"},
-                        {tutor: madison}
+                        {tutor: bailey, note: "(CS1 & P1)"},
+                        {tutor: rowan, note: "(C2)"}
                     ];
 
     // THURSDAY                
     const THUR_9_10 = [
-                        {tutor: rowan},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: rowan, note: "(C2)"},
+                        {tutor: maxwell, note: "(CS1)"}
                     ];
     const THUR_10_11 = [
-                        { tutor: mattie}
+                        {tutor: rowan, note: "(C2)"},
+                        {tutor: maxwell, note: "(CS1)"}
                     ];
     const THUR_11_12 = [
-                        {tutor: mattie},
-                        {tutor: rowan},
-                        {tutor: jordan, note: "(CS1 & P1)"}
+                        {tutor: rowan, note: "(C2)"}
                     ];
     const THUR_12_1 = [
-                        {tutor: mattie}, 
-                        {tutor: madison}
-                    ];
-    const THUR_1_2 = [
-                        {tutor: mattie},
-                        {tutor: madison},
                         {tutor: mary}
                     ];
+    const THUR_1_2 = [
+                        {tutor: maxwell, note: "(CS1)"}
+                    ];
     const THUR_2_3 = [
-                        {tutor: madison},
-                        {tutor: mary, note: "[-2:30]"},
-                        {tutor: maxwell, note: "(CS1) [2:30-]"},
-                        {tutor: nate, note: "[2:30-]"}
-                        
+                        {tutor: maxwell, note: "(CS1)"}  
                     ]
     const THUR_3_4 = [
-                        {tutor: desi},
                         {tutor: maxwell, note: "(CS1)"},
-                        {tutor: madison}
+                        {tutor: mattie, note: "(CS2)"}
                     ]
     const THUR_4_5 = [
-                        {tutor: desi},
                         {tutor: maxwell, note: "(CS1)"},
-                        {tutor: nate}
+                        {tutor: mattie, note: "(CS2)"}
                     ]
     const THUR_5_6 = [
-                        {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: maxwell, note: "(CS1)"},
-                        {tutor: nate}
+                        {tutor: mattie, note: "(CS2)"}
                     ]
     const THUR_6_7 = [
-                        {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: rowan},
-                        {tutor: nate}
+                        {tutor: mattie, note: "(CS2)"}
                     ];
     const THUR_7_8 = [
-                        {tutor: bailey, note: "(CS1 & P1)"},
-                        {tutor: rowan},
-                        {tutor: nate}
+                        {tutor: mattie, note: "(CS2)"}
                     ];
 
     //FRIDAY
     const FRI_9_10 = [
-                        {tutor: maxwell, note: "(CS1)"},
-                        {tutor: jamie}
+                        {tutor: mary}
                     ]
     const FRI_10_11 = [
-                        {tutor: jamie},
-                        {tutor: desi}
+                        {tutor: mary}
                     ]
     const FRI_11_12 = [
-                        {tutor: jamie},
-                        {tutor: nate},
-                        {tutor: rowan}
+                        {tutor: nate, note: "(CS2)"}
                     ]
     const FRI_12_1 = [
-                        {tutor: mattie},
-                        {tutor: jamie},
-                        {tutor: rowan},
-                        {tutor: drj, note: "[12:30-]"}
+                        {tutor: nate, note: "(CS2)"}
                     ]
-    const FRI_1_2 = [
-                        {tutor: jamie},
-                        {tutor: mary},
-                        {tutor: drj}
-                    ]
-    const FRI_2_3 = [
-                        {tutor: jamie},
-                        {tutor: desi}
-                    ]
-    const FRI_3_4 = [
-                        {tutor: desi},
-                        {tutor: rowan}
-                    ]
+    const FRI_1_2 = ['CLOSED']
+    const FRI_2_3 = ['CLOSED']
+    const FRI_3_4 = ['CLOSED']
     const FRI_4_5 = ['CLOSED']
     const FRI_5_6 = ['CLOSED']
     const FRI_6_7 = ['CLOSED']
@@ -913,7 +876,7 @@
     </div>
 
     <div class="flex flex-col items-center">
-        <h2 class="text-4xl font-bold mt-10"> Tutor Schedule </h2>
+        <h2 class="text-4xl font-bold mt-10"> Finals Week Tutor Schedule </h2>
         <p class="w-3/4 md:w-2/3 lg:w-1/2 indent-7 m-4 leading-loose"> Each tutor is capable of teaching all areas of math; however, not all tutors can cover specialized subjects such as Physics 1 and 2, and Computer Science 1 and 2. Additionally, each tutor has different available tutoring times. Please select subject(s) to find the tutor(s) or time slots that best fit your schedule and meet your needs.</p>
     </div>
 
@@ -1047,9 +1010,9 @@
     <hr class="">
 
     <!-- Tutor Schedule -->
-    <h2 class="text-4xl font-bold mt-10 text-center"> Tutor-Specific Schedule </h2> 
+    <h2 class="text-4xl font-bold mt-10 text-center"> Finals Week Tutor-Specific Schedule </h2> 
 
-    <p class="mt-5 w-1/2 mx-auto text-center">Here is the full tutoring schedule if you'd like to plan ahead or prefer to manually search for a tutor.<br>Note: Tutors shown in black assist with mathematics only, those in red also support computer science, those in blue support physics, and those in purple support both computer science and physics.</p>
+    <p class="mt-5 w-1/2 mx-auto text-center">Here is the full tutoring schedule for finals week if you'd like to plan ahead or prefer to manually search for a tutor.<br>Note: Tutors shown in black assist with mathematics only, those in red also support computer science, those in blue support physics, and those in purple support both computer science and physics.</p>
 
     <!-- Tutor Scheudle Tablet and Desktop view -->
     <div class="flex justify-center mb-20">
