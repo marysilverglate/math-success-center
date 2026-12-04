@@ -636,12 +636,12 @@
     // MONDAY
     const MON_9_10 = [
                         {tutor: nate, note: "(CS 2)"},
-                        {tutor: "Dr. Martin"},
+                        {tutor: {t_name: "Dr. Martin", t_color: "black"}},
                         {tutor: maxwell, note: "(CS 1)"}
                     ];
     const MON_10_11 = [
                         {tutor: nate, note: "(CS 2)"},
-                        {tutor: "Dr. Martin"},
+                        {tutor: {t_name: "Dr. Martin", t_color: "black"}},
                         {tutor: maxwell, note: "(CS 1)"}
                     ];
     const MON_11_12 = [
