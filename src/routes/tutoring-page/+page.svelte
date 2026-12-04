@@ -2138,9 +2138,7 @@
                                 <TableBodyCell>2:00 - 3:00 P.M.</TableBodyCell>
                                 <TableBodyCell>
                                     <Listgroup items={FRI_2_3} let:item class="w-25 text-center shadow-md black-color">
-                                        <span style="color:{item.tutor.t_color}">
-                                            {item.tutor.t_name} {item.note}
-                                          </span>
+                                        {item}
                                     </Listgroup>
                                 </TableBodyCell>
                             </TableBodyRow>
@@ -2149,9 +2147,7 @@
                                 <TableBodyCell>3:00 - 4:00 P.M.</TableBodyCell>
                                 <TableBodyCell>
                                     <Listgroup items={FRI_3_4} let:item class="w-25 text-center shadow-md black-color">
-                                        <span style="color:{item.tutor.t_color}">
-                                            {item.tutor.t_name} {item.note}
-                                          </span>
+                                        {item}
                                     </Listgroup>
                                 </TableBodyCell>
                             </TableBodyRow>
