@@ -58,7 +58,7 @@
 
                 <!-- Hours -->
                 <div class="lg:w-5/6 px-5 pt-0 pb-5 md:mt-3 mt-16 sm:mx-auto lg:text-xl rounded-3xl bg-gray-50 w-full h-9/10 text-center my-auto">
-                    <h1>Finals Operating Hours</h1>
+                    <h1>Finals Week Operating Hours</h1>
                     <Table shadow hoverable={true} striped={true}>
             
                         <TableHead theadClass="black-bg white-color text-center md:text-lg">
