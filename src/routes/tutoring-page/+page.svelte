@@ -848,7 +848,9 @@
     const FRI_12_1 = [
                         {tutor: nate, note: "(CS2)"}
                     ]
-    const FRI_1_2 = ['CLOSED']
+    const FRI_1_2 =  [
+                        {tutor: mary}
+                    ]       
     const FRI_2_3 = ['CLOSED']
     const FRI_3_4 = ['CLOSED']
     const FRI_4_5 = ['CLOSED']
