@@ -58,7 +58,7 @@
 
                 <!-- Hours -->
                 <div class="lg:w-5/6 px-5 pt-0 pb-5 md:mt-3 mt-16 sm:mx-auto lg:text-xl rounded-3xl bg-gray-50 w-full h-9/10 text-center my-auto">
-                    <h1>Operating Hours</h1>
+                    <h1>Finals Week Operating Hours</h1>
                     <Table shadow hoverable={true} striped={true}>
             
                         <TableHead theadClass="black-bg white-color text-center md:text-lg">
@@ -89,9 +89,9 @@
                                 <TableBodyCell>Friday</TableBodyCell>
 
                                 <!-- Md screen  -->
-                                <TableBodyCell class="block lg:hidden">9 A.M. - 4 P.M. </TableBodyCell>
+                                <TableBodyCell class="block lg:hidden">9 A.M. - 2 P.M. </TableBodyCell>
                                 <!-- Lg screen -->
-                                <TableBodyCell class="hidden lg:block"><p>9 A.M.</p> <p>-</p> <p>4 P.M.</p> </TableBodyCell>
+                                <TableBodyCell class="hidden lg:block"><p>9 A.M.</p> <p>-</p> <p>2 P.M.</p> </TableBodyCell>
                             </TableBodyRow>
             
                             <TableBodyRow class="hover:bg-[var(--lu-gold)]">
